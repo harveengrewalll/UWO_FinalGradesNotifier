@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Unique identifier for this LaunchAgent -->
+    <key>Label</key>
+    <string>com.studentcentre.notifier</string>
+    
+    <!-- Command to run - WILL BE REPLACED BY INSTALL SCRIPT -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>PYTHON_PATH_PLACEHOLDER</string>
+        <string>DAEMON_PATH_PLACEHOLDER</string>
+    </array>
+    
+    <!-- Working directory - WILL BE REPLACED BY INSTALL SCRIPT -->
+    <key>WorkingDirectory</key>
+    <string>PROJECT_PATH_PLACEHOLDER</string>
+    
+    <!-- Run at load (login) -->
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <!-- Keep the daemon running - restart if it crashes -->
+    <key>KeepAlive</key>
+    <true/>
+    
+    <!-- Standard output and error logs -->
+    <key>StandardOutPath</key>
+    <string>STDOUT_LOG_PLACEHOLDER</string>
+    
+    <key>StandardErrorPath</key>
+    <string>STDERR_LOG_PLACEHOLDER</string>
+    
+    <!-- Environment variables -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+    
+    <!-- Throttle interval - prevent rapid restarts -->
+    <key>ThrottleInterval</key>
+    <integer>60</integer>
+    
+    <!-- Nice value (priority) - default is 0, positive values are lower priority -->
+    <key>Nice</key>
+    <integer>5</integer>
+</dict>
+</plist>
